@@ -21,6 +21,10 @@ namespace IISPoolManager
             InitializeTrayIcon();
             InitializeTimer();
             CheckIISService();
+
+            this.WindowState = FormWindowState.Minimized;
+            this.ShowInTaskbar = false;
+            trayIcon.Visible = true;
         }
 
         private void InitializeTrayIcon()
